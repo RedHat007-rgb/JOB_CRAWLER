@@ -1,0 +1,173 @@
+SUPPORTED_SOURCES = [
+    {
+        "id": "openai_ashby",
+        "label": "OpenAI Careers",
+        "hint": "Public Ashby board",
+        "category": "supported",
+    },
+    {
+        "id": "reddit_greenhouse",
+        "label": "Reddit Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "datadog_greenhouse",
+        "label": "Datadog Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "figma_greenhouse",
+        "label": "Figma Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "airbnb_greenhouse",
+        "label": "Airbnb Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "coinbase_greenhouse",
+        "label": "Coinbase Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "vercel_greenhouse",
+        "label": "Vercel Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "stripe_greenhouse",
+        "label": "Stripe Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "robinhood_greenhouse",
+        "label": "Robinhood Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "discord_greenhouse",
+        "label": "Discord Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "cloudflare_greenhouse",
+        "label": "Cloudflare Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "brex_greenhouse",
+        "label": "Brex Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "yc_jobs",
+        "label": "Y Combinator Jobs",
+        "hint": "Public Work at a Startup listings",
+        "category": "supported",
+    },
+    {
+        "id": "palantir_lever",
+        "label": "Palantir Jobs",
+        "hint": "Public Lever feed",
+        "category": "supported",
+    },
+    {
+        "id": "wise_smartrecruiters",
+        "label": "Wise Jobs",
+        "hint": "Public SmartRecruiters feed",
+        "category": "supported",
+    },
+    {
+        "id": "visa_smartrecruiters",
+        "label": "Visa Jobs",
+        "hint": "Public SmartRecruiters feed",
+        "category": "supported",
+    },
+    {
+        "id": "hubspot_greenhouse",
+        "label": "HubSpot Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "dropbox_greenhouse",
+        "label": "Dropbox Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "affirm_greenhouse",
+        "label": "Affirm Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "lyft_greenhouse",
+        "label": "Lyft Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "faire_greenhouse",
+        "label": "Faire Jobs",
+        "hint": "Public Greenhouse board",
+        "category": "supported",
+    },
+    {
+        "id": "achievers_lever",
+        "label": "Achievers Jobs",
+        "hint": "Public Lever feed",
+        "category": "supported",
+    },
+    {
+        "id": "pointclickcare_lever",
+        "label": "PointClickCare Jobs",
+        "hint": "Public Lever feed",
+        "category": "supported",
+    },
+    {
+        "id": "pagerduty_smartrecruiters",
+        "label": "PagerDuty Jobs",
+        "hint": "Public SmartRecruiters feed",
+        "category": "supported",
+    },
+    {
+        "id": "hellofresh_smartrecruiters",
+        "label": "HelloFresh Jobs",
+        "hint": "Public SmartRecruiters feed",
+        "category": "supported",
+    },
+]
+
+RESTRICTED_SOURCES = [
+    {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "hint": "Needs approved partner/API access. Direct scraping is not enabled.",
+        "category": "restricted",
+    },
+    {
+        "id": "indeed",
+        "label": "Indeed",
+        "hint": "Needs approved partner/API access. Direct scraping is not enabled.",
+        "category": "restricted",
+    },
+    {
+        "id": "google_jobs",
+        "label": "Google Jobs",
+        "hint": "Google Jobs is an aggregator and needs a dedicated upstream feed strategy.",
+        "category": "restricted",
+    },
+]
